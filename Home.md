@@ -17,6 +17,6 @@ A number of other tools are implemented, such as tracking reading and learning p
 - Platforms Supported: Web, Android, iOS
 - Database Engine: MySQL
 
-For more information about design and planning, please see the attached design document below
+For more information about the BookWorms project, please see the attached design document below
 
 [Design Document PDF](https://github.com/user-attachments/files/21740036/BookWorms_DesignDocument.pdf)
